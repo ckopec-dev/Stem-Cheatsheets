@@ -39,3 +39,24 @@
 - Edit the object's mesh: change "Object Mode" to "Edit Mode" (upper left 2nd menu). Left-click to select mesh point. G to grab point and move and left-click to release.
 - Edit with proportional editing: o-key. Now grabbing affects everything in the circle, which can be adjusted with the mouse wheel.
 - Duplicate selected object: shift-D
+
+## From Donut Tutorial
+
+- orbit: middle-mouse click, drag
+- pan: shift middle-mouse click, drag
+- zoom: mouse scroll wheel
+- fly to selected object: numpad period 
+- delete selected object: delete
+- add new object: menu->add->mesh->object
+        - add object window (e.g. torus) is available initially. 
+- change shading of selected object: right-click, shade
+- move selected object: g (for grab)
+- rotate selected object: r (for rotate)
+- scale selected object: s (for scale)
+- lock g/r/s to axis: press x/y/z (e.g. g then x)
+- switch mode (menu or tab): object/edit
+- switch selection type (menu): vertex(1)/edge(2)/face(3)
+- delete a face: select it and delete (or x), and confirm
+- make object thicker: add solidify modifier (applies to entire mesh)
+- smooth edges: add subdivision surface modifier (change levels viewport to change the number of times it increases/decreases the geometry)
+- add loop cut (increase edges/vertices): ctrl-R
