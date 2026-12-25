@@ -60,3 +60,4 @@
 - make object thicker: add solidify modifier (applies to entire mesh)
 - smooth edges: add subdivision surface modifier (change levels viewport to change the number of times it increases/decreases the geometry)
 - add loop cut (increase edges/vertices): ctrl-R
+- add loop cut to a single face: select case, then ctrl-I. use mouse to adjust, then left-click to place. if you need to modify after it's been placed, press G twice to edit
