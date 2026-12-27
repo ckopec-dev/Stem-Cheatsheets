@@ -40,6 +40,12 @@
 - Edit with proportional editing: o-key. Now grabbing affects everything in the circle, which can be adjusted with the mouse wheel.
 - Duplicate selected object: shift-D
 
+## Scripting
+
+- You can run scripts directly through Blender's bundled Python executable in headless mode
+
+`blender --background --python your_script.py`
+
 ## From Donut Tutorial
 
 - orbit: middle-mouse click, drag
