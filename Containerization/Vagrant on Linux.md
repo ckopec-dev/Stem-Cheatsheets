@@ -29,6 +29,7 @@ mkdir myvm && cd myvm
 vagrant init bento/ubuntu-24.04   # create Vagrantfile
 vagrant up                        # download box and boot
 vagrant ssh                       # log in
+exit                              # log out
 vagrant destroy -f                # delete the VM
 ```
 
